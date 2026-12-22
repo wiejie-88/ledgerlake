@@ -1,5 +1,7 @@
 # LedgerLake
 
+[![CI](https://github.com/wiejie-88/ledgerlake/actions/workflows/ci.yml/badge.svg)](https://github.com/wiejie-88/ledgerlake/actions/workflows/ci.yml)
+
 A batch lakehouse for a fictional Malaysian consumer fintech app, built to run on one laptop:
 - synthetic operational data in **Postgres** and app events in **MongoDB**;
 - extracted incrementally into **Apache Iceberg** tables on **MinIO**;
